@@ -1,0 +1,105 @@
+{
+  "cesp_version": "1.0",
+  "name": "producer_tags",
+  "display_name": "Hip-Hop Producer Tags",
+  "version": "1.0.0",
+  "description": "Iconic hip-hop producer drops mapped to coding events. Metro Boomin, DJ Mustard, Wheezy, Jetsonmade, Quay Global, 808 Mafia, Take a Daytrip, and Benny X.",
+  "author": {
+    "name": "Gary Sheng",
+    "github": "garysheng"
+  },
+  "license": "fair-use",
+  "language": "en",
+  "tags": ["hip-hop", "rap", "producer-tags", "music", "meme"],
+  "categories": {
+    "session.start": {
+      "sounds": [
+        {
+          "file": "sounds/metro_boomin_want_some_more.mp3",
+          "label": "Metro Boomin — want some more",
+          "sha256": "034dfe460ab4a1e16ae56a73ad321ae450489dde56e284060cc3830ecb96d1fd"
+        },
+        {
+          "file": "sounds/eight_oh_eight_mafia.mp3",
+          "label": "808 Mafia",
+          "sha256": "fd7691317b29400e164990c238698cb41012447bd8679a8e4f967b39ce953dd2"
+        }
+      ]
+    },
+    "task.acknowledge": {
+      "sounds": [
+        {
+          "file": "sounds/mustard_on_the_beat.mp3",
+          "label": "Mustard on the beat (DJ Mustard)",
+          "sha256": "3397fd676c3be6685915f5e4ff39e9eaec2a0d214bad7be2043fb5b59a0e3bdd"
+        },
+        {
+          "file": "sounds/cook_that_up_quay.mp3",
+          "label": "Cook that up, Quay (Quay Global)",
+          "sha256": "31bb8e925190580a871483fa098fdad6f0e474b653151b62689a66ac00d37073"
+        }
+      ]
+    },
+    "task.complete": {
+      "sounds": [
+        {
+          "file": "sounds/jetson_made_another_one.mp3",
+          "label": "Jetson made another one (Jetsonmade)",
+          "sha256": "d65be55d32c866797517f1411790ebcb3cf94f92acb5409972a8fc64f7214777"
+        },
+        {
+          "file": "sounds/wheezy_outta_here.mp3",
+          "label": "Wheezy outta here",
+          "sha256": "1d6f12a7e9114b56251cd679705d665e78b2bb0c7813e54ff9db9bd5b44d4543"
+        },
+        {
+          "file": "sounds/take_a_daytrip.mp3",
+          "label": "Take a Daytrip",
+          "sha256": "58f9c0ed7d5cb0fa772797aef116ef0fea75ef375d9b7c564dff23db418bf448"
+        }
+      ]
+    },
+    "task.error": {
+      "sounds": [
+        {
+          "file": "sounds/if_young_metro_dont_trust_you.mp3",
+          "label": "If Young Metro don't trust you (Metro Boomin)",
+          "sha256": "742601b91e45ad629a403e617770ebeff71b221104f7e8e0e51d44e4586551de"
+        },
+        {
+          "file": "sounds/benny_x.mp3",
+          "label": "Benny X",
+          "sha256": "f052b43e701ff51dcd7c245fb72ba76086f9053c09f8b5c4467659661460e59e"
+        }
+      ]
+    },
+    "input.required": {
+      "sounds": [
+        {
+          "file": "sounds/benny_x.mp3",
+          "label": "Benny X",
+          "sha256": "f052b43e701ff51dcd7c245fb72ba76086f9053c09f8b5c4467659661460e59e"
+        },
+        {
+          "file": "sounds/metro_boomin_want_some_more.mp3",
+          "label": "Metro Boomin — want some more",
+          "sha256": "034dfe460ab4a1e16ae56a73ad321ae450489dde56e284060cc3830ecb96d1fd"
+        }
+      ]
+    },
+    "resource.limit": {
+      "sounds": [
+        {
+          "file": "sounds/if_young_metro_dont_trust_you.mp3",
+          "label": "If Young Metro don't trust you (Metro Boomin)",
+          "sha256": "742601b91e45ad629a403e617770ebeff71b221104f7e8e0e51d44e4586551de"
+        },
+        {
+          "file": "sounds/eight_oh_eight_mafia.mp3",
+          "label": "808 Mafia",
+          "sha256": "fd7691317b29400e164990c238698cb41012447bd8679a8e4f967b39ce953dd2"
+        }
+      ]
+    }
+  }
+}
